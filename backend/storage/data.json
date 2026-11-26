@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "username": "charan_07",
+      "password_hash": "2f40491814418aea9a98e596fb833a78$fc70657b03f1fda449232be814872668af597f713c89dd0d3397bee69afcbc0b",
+      "name": "Charan Reddy",
+      "programme": "B.Tech CSAI",
+      "year": "Year 2",
+      "bio": "",
+      "skills": []
+    },
+    {
+      "username": "charviii",
+      "password_hash": "aabff1b8c20a97e6ebe8b9fc3682f3ae$be88f33713f5d635f9eaf3e9863f505060f455c665153c06d3b6a9fc26499e70",
+      "name": "Charvitha Rddy",
+      "programme": "B.Tech CSAI",
+      "year": "Year 2",
+      "bio": "",
+      "skills": []
+    },
+    {
+      "username": "praveen",
+      "password_hash": "0cc9a99b0c9565711287ba305a0c7c0c$630bfa335edfdcf592b72d23ffcfac7866cac060a0a3a56cc3c5df23db276a0e",
+      "name": "Praveen Kumar N",
+      "programme": "B.Tech CSAI",
+      "year": "Year 2",
+      "bio": "",
+      "skills": []
+    }
+  ],
+  "edges": [],
+  "pending_requests": {
+    "charan_07": [
+      "charviii"
+    ]
+  },
+  "posts": [],
+  "groups": []
+}
